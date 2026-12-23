@@ -23,10 +23,6 @@ function repos() {
   cd ~/.repos/$1
 }
 
-# proto
-export PROTO_HOME="$HOME/.proto";
-export PATH="$PROTO_HOME/bin:$PATH";
-
 # nvim
 export PATH="$HOME/.nvim/nvim-0.12.2/bin:$PATH"
 
@@ -35,12 +31,12 @@ export GOPATH="$HOME/.go"
 export PATH="$GOPATH/bin:$PATH"
 
 # zig
-export ZIG_VERSION="0.16.0"
+export ZIG_VERSION="0.17.0"
 export ZIG_INSTALL="$HOME/.zig/zig-$ZIG_VERSION"
 export PATH="$ZIG_INSTALL:$PATH"
 
 # node
-export NODE_VERSION="24.19.0"
+export NODE_VERSION="26.14.0"
 export NODE_INSTALL="$HOME/.node/node-$NODE_VERSION"
 export PATH="$NODE_INSTALL/bin:$PATH"
 
@@ -67,5 +63,7 @@ export PATH="$HOME/.ripgrep:$PATH"
 export PATH="$HOME/.binaryen/binaryen_123/bin:$PATH"
 export PATH="$HOME/.rar:$PATH"
 export PATH="$HOME/.opencode/bin:$PATH"
+export PATH="$HOME/.blood/bin:$PATH"
 export PATH="/Applications/CMake.app/Contents/bin:$PATH"
+export PATH="$HOME/.proto/bin:$PATH"
  
